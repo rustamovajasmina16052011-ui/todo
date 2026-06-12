@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1 class="title">My ToDo</h1>
+    <h2 class="full-date">12.Iyun.2026-yil</h2>
+
+    <form id="form">
+      <p id="message"></p>
+
+      <div style="display: flex; align-items: center; gap: 6px">
+        <input type="text" name="input" placeholder="vazifani kiriting..." />
+        <button class="btn">saqlash</button>
+      </div>
+    </form>
+
+    <ul class="tasks"></ul>
+
+    <div class="modal hidden">
+      <div class="modal-header">
+        <h3>Change task</h3>
+        <p class="close-modal">X</p>
+      </div>
+
+      <form id="edit-form">
+        <input type="text" name="edit-input" placeholder="change task..." />
+        <button class="change-btn">change</button>
+      </form>
+    </div>
+    <div class="overlay hidden"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
